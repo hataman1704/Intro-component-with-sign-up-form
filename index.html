@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./css/style.css">
+  
+  <title>Frontend Mentor | Intro component with sign up form</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="login_section">
+    <!-- Left section -->
+      <section class="left_section">
+        <h1>Learn to code by watching others</h1>
+        
+        <p>See how experienced developers solve problems in real-time. Watching scripted tutorials is great, 
+        but understanding how developers think is invaluable. </p>
+      </section>
+
+    <!-- Right section -->
+      <section class="right_section">
+        <div class="advertistment"> 
+          <span><strong>Try it free 7 days</strong> then</span> 
+          <span>$20/mo. thereafter</span>
+        </div>
+        
+        <form class="signup_form" action="#" method="post">
+
+          <div class="form_group">
+            <div class="form_group_div">
+              <input type="text" placeholder="First Name" name="firstName" id="firstName">
+              <img src="./images/icon-error.svg" alt="" class="error_icon">
+            </div>
+            <small class="error_message">
+              <i></i>
+            </small>
+          </div>
+
+          <div class="form_group">
+            <div class="form_group_div">
+              <input type="text" placeholder="Last Name" name="lastName" id="lastName">
+              <img src="./images/icon-error.svg" alt="" class="error_icon">
+            </div>
+            <small class="error_message">
+  
+            </small>
+          </div>
+
+          <div class="form_group">
+            <div class="form_group_div">
+              <input type="email" placeholder="email@example/com" name="email" id="email">
+              <img src="./images/icon-error.svg" alt="" class="error_icon">
+            </div>
+            <small class="error_message">
+              <i></i>
+            </small>
+          </div>
+
+          <div class="form_group">
+            <div class="form_group_div">
+              <input type="password" placeholder="Password" name="password" id="password">
+              <img src="./images/icon-error.svg" alt="" class="error_icon">
+            </div>
+            <small class="error_message">
+              <i></i>
+            </small>
+          </div>
+          
+          <!-- Claim button -->
+          <button class="btn_claim" type="button">Claim your free trial</button>
+          <small>By clicking the button, you are agreeing to our
+             <a href="#" class="terms-link">Terms and Services</a>
+          </small>
+            
+        </form>  
+      </section>
+  </div>
+  
+  <footer>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Hataman</a>.
+    </p>
+  </footer>
+  <script src="./javascript.js"></script>
+</body>
+</html>
